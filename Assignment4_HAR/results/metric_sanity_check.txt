@@ -1,0 +1,1 @@
+Accuracy, confusion matrix, and per-class accuracy functions passed a small hand-calculated sanity test.

@@ -1,0 +1,51 @@
+Raw train X: (7352, 128, 9); y: (7352,); subject: (7352,)
+Raw test  X: (2947, 128, 9); y: (2947,); subject: (2947,)
+Activity labels converted 1..6 -> 0..5
+X_train: shape=(5891, 128, 9), dtype=torch.float32
+y_train: shape=(5891,), dtype=torch.int64
+X_val: shape=(1461, 128, 9), dtype=torch.float32
+y_val: shape=(1461,), dtype=torch.int64
+X_test: shape=(2947, 128, 9), dtype=torch.float32
+y_test: shape=(2947,), dtype=torch.int64
+Window split: train=5891, validation=1461, test=2947
+Subjects: train=[1, 5, 6, 7, 8, 11, 14, 16, 17, 19, 21, 22, 23, 26, 27, 28, 29], validation=[3, 15, 25, 30], test=[2, 4, 9, 10, 12, 13, 18, 20, 24]
+Train-file counts: [1226, 1073, 986, 1286, 1374, 1407] Test-file counts: [496, 471, 420, 491, 532, 537]
+Parameter count calculation:
+One LSTM direction: 4 x 64 x (9 + 64) + 4 x 64 = 18,944
+BiLSTM: 2 x 18,944 = 37,888
+Attention: 64 x 128 + 64 + 64 = 8,320
+Classifier: 128 x 6 + 6 = 774
+Total = 37,888 + 8,320 + 774 = 46,982
+Trainable parameters: 46,982
+Initial train loss: 1.77704 (expected near log(6)=1.79176)
+Epoch 01/30 train_loss=0.9895 val_loss=0.3627 val_accuracy=0.8877 best=1
+Epoch 02/30 train_loss=0.2082 val_loss=0.1353 val_accuracy=0.9610 best=2
+Epoch 03/30 train_loss=0.1548 val_loss=0.1099 val_accuracy=0.9678 best=3
+Epoch 04/30 train_loss=0.1332 val_loss=0.1461 val_accuracy=0.9528 best=3
+Epoch 05/30 train_loss=0.1221 val_loss=0.1216 val_accuracy=0.9541 best=3
+Epoch 06/30 train_loss=0.1181 val_loss=0.1418 val_accuracy=0.9521 best=3
+Epoch 07/30 train_loss=0.1094 val_loss=0.2574 val_accuracy=0.9322 best=3
+Epoch 08/30 train_loss=0.1130 val_loss=0.1399 val_accuracy=0.9452 best=3
+Epoch 09/30 train_loss=0.1102 val_loss=0.1562 val_accuracy=0.9493 best=3
+Epoch 10/30 train_loss=0.1107 val_loss=0.1913 val_accuracy=0.9452 best=3
+Epoch 11/30 train_loss=0.1101 val_loss=0.1342 val_accuracy=0.9446 best=3
+Epoch 12/30 train_loss=0.1040 val_loss=0.1861 val_accuracy=0.9459 best=3
+Epoch 13/30 train_loss=0.1021 val_loss=0.1327 val_accuracy=0.9569 best=3
+Epoch 14/30 train_loss=0.1065 val_loss=0.1624 val_accuracy=0.9528 best=3
+Epoch 15/30 train_loss=0.1025 val_loss=0.1838 val_accuracy=0.9487 best=3
+Epoch 16/30 train_loss=0.1023 val_loss=0.1324 val_accuracy=0.9507 best=3
+Epoch 17/30 train_loss=0.1040 val_loss=0.1688 val_accuracy=0.9535 best=3
+Epoch 18/30 train_loss=0.1036 val_loss=0.1702 val_accuracy=0.9507 best=3
+Epoch 19/30 train_loss=0.0977 val_loss=0.2260 val_accuracy=0.9493 best=3
+Epoch 20/30 train_loss=0.1057 val_loss=0.2164 val_accuracy=0.9493 best=3
+Epoch 21/30 train_loss=0.1021 val_loss=0.2092 val_accuracy=0.9446 best=3
+Epoch 22/30 train_loss=0.1073 val_loss=0.1740 val_accuracy=0.9480 best=3
+Epoch 23/30 train_loss=0.1112 val_loss=0.1833 val_accuracy=0.9452 best=3
+Epoch 24/30 train_loss=0.1057 val_loss=0.1857 val_accuracy=0.9452 best=3
+Epoch 25/30 train_loss=0.1009 val_loss=0.2029 val_accuracy=0.9535 best=3
+Epoch 26/30 train_loss=0.1045 val_loss=0.1697 val_accuracy=0.9384 best=3
+Epoch 27/30 train_loss=0.0989 val_loss=0.2099 val_accuracy=0.9493 best=3
+Epoch 28/30 train_loss=0.1043 val_loss=0.1951 val_accuracy=0.9493 best=3
+Epoch 29/30 train_loss=0.0938 val_loss=0.2381 val_accuracy=0.9528 best=3
+Epoch 30/30 train_loss=0.1012 val_loss=0.1546 val_accuracy=0.9658 best=3
+Training complete. Best epoch 3; val loss 0.1099; elapsed 547.2s

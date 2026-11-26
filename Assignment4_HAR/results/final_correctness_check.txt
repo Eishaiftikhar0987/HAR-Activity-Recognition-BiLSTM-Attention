@@ -1,0 +1,26 @@
+FINAL CHECKLIST — TASKS 1–4
+
+Task 1
+PASS: raw shapes are (7352,128,9) train and (2947,128,9) test.
+PASS: labels converted 1..6 to 0..5.
+PASS: validation subjects are exactly [3,15,25,30].
+PASS: split sizes 5891 train, 1461 validation, 2947 test.
+PASS: no overlap among train/validation/test subjects.
+PASS: standardization statistics are computed on training split only and applied to validation/test.
+PASS: standardized training channel means approximately 0 and standard deviations approximately 1.
+PASS: expected per-activity file counts match assignment.
+
+Task 2
+PASS: manual RNNCell, LSTMCell, LSTM layer, BiLSTM, Attention and HARNet are present.
+PASS: no nn.RNN/LSTM/GRU/RNNCell/LSTMCell/GRUCell/MultiheadAttention or sklearn/Keras/TensorFlow imports.
+PASS: output shapes and attention normalization checks pass.
+PASS: trainable parameter count equals 46982.
+
+Task 3
+PASS: training settings in script: 30 epochs, batch size 64, Adam lr=0.001, cross-entropy, clip norm=1.0, epoch shuffle.
+NOTE: saved training history/checkpoint was generated with TorchScript compilation of the same handwritten layers for CPU speed; no built-in recurrent/attention layers were substituted. TorchScript has been removed from the current train.py source. Full eager CPU retraining was not completed in this correction pass due to runtime.
+
+Task 4
+PASS: saved best checkpoint re-evaluated with current eager model.
+PASS: test accuracy 89.41%; confusion matrix total 2947 and row sums match class totals.
+PASS: per-class accuracies computed manually in NumPy.

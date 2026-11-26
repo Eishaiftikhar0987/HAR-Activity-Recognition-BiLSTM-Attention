@@ -1,0 +1,15 @@
+Task 1 verification checks: PASS
+
+Window split: train=5891, validation=1461, test=2947
+Train volunteers: [1, 5, 6, 7, 8, 11, 14, 16, 17, 19, 21, 22, 23, 26, 27, 28, 29]
+Validation volunteers: [3, 15, 25, 30]
+Test volunteers: [2, 4, 9, 10, 12, 13, 18, 20, 24]
+No volunteer overlap: PASS
+Training channel means after standardization (all 9 channels): [ 5.1659036e-08 -6.9191131e-10  9.1495608e-08  2.8169615e-07
+ -2.1209681e-08  2.9874317e-07  9.3065704e-05 -5.6572406e-07
+  1.7224145e-06]
+Training channel std after standardization (all 9 channels): [0.9999758 0.9999996 1.0000081 0.9999674 1.0000056 1.0000061 1.0000055
+ 0.9998868 0.999974 ]
+Mean close to 0 (tolerance 1e-4): PASS
+Std close to 1 (tolerance 1e-3): PASS
+Activity count verification against assignment table: PASS

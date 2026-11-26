@@ -1,0 +1,8 @@
+One LSTM direction: 4 x 64 x (9 + 64) + 4 x 64 = 18,944
+BiLSTM: 2 x 18,944 = 37,888
+Attention: 64 x 128 + 64 + 64 = 8,320
+Classifier: 128 x 6 + 6 = 774
+Total = 37,888 + 8,320 + 774 = 46,982
+Count from model: 46982
+logits: torch.Size([2, 6]) attention: torch.Size([2, 128])
+Parameter, recurrent output-shape, and attention checks: OK
